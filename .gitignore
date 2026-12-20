@@ -1,0 +1,26 @@
+# ARA 2779 — Habitat Guardian · Dogs
+# Local-first data: never commit observations, habitat plans or exports
+*.local.json
+exports/
+habitat-plans/
+observations/
+*.gpx
+*.kml
+# Sensitive locations and images
+private/
+locations/
+*.private.*
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
